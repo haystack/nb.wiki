@@ -1,1 +1,1 @@
-Docs.
+All NB models are defined in this [folder](https://github.com/haystack/nb/tree/master/models) and you can reference [Sequelize Docs](https://sequelize.org/v5/) for more help.
