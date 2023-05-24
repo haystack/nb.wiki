@@ -1,1 +1,1 @@
-Client Docs
+![image](https://github.com/haystack/nb/assets/22763091/bf969f99-f7bc-452b-b454-a85aec7e9224)
