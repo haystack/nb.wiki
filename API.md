@@ -1,1 +1,3 @@
-API
+All NB routes are defined in this [folder](https://github.com/haystack/nb/tree/master/routes) and added to the app in this [file](https://github.com/haystack/nb/blob/2b11059855eb48d41f9f19d4df30abd8112f9ba3/app.js#L81).
+
+Important: NB uses [Passport](https://www.passportjs.org/) to check the user authentication, and to secure a route you can pass `passport.authenticate('jwt', { session: false })` when adding the route into the app, similar to this [example](https://github.com/haystack/nb/blob/2b11059855eb48d41f9f19d4df30abd8112f9ba3/app.js#L84).
