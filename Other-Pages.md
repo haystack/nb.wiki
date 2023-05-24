@@ -1,1 +1,1 @@
-Other Pages Docs
+All UI pages are defined in this [file](https://github.com/haystack/nb/blob/master/src/router.js) and the `.vue` can be found in this [folder](https://github.com/haystack/nb/tree/master/src/views).
