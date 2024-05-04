@@ -10,4 +10,6 @@
   * [Client](https://github.com/haystack/nb/wiki/Client)
   * Roles
     * [TA](https://github.com/haystack/nb/wiki/TA)
+  * Misc
+    * [Connect to an NB Database hosted at MIT](https://github.com/haystack/nb/wiki/Connect-to-an-NB-Database-hosted-at-MIT)
 
