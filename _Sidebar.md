@@ -12,4 +12,6 @@
     * [TA](https://github.com/haystack/nb/wiki/TA)
   * Misc
     * [Connect to an NB Database hosted at MIT](https://github.com/haystack/nb/wiki/Connect-to-an-NB-Database-hosted-at-MIT)
+    * [Renew PROD SSL certificate](https://github.com/haystack/nb/wiki/Renew-PROD-SSL-certificate)
+
 
